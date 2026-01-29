@@ -1,0 +1,11 @@
+C:\Users\yasha\OneDrive\Desktop\Foundational Track\YCCECalc\bin\Debug\net8.0\YCCECalc.deps.json
+C:\Users\yasha\OneDrive\Desktop\Foundational Track\YCCECalc\bin\Debug\net8.0\YCCECalc.dll
+C:\Users\yasha\OneDrive\Desktop\Foundational Track\YCCECalc\bin\Debug\net8.0\YCCECalc.pdb
+C:\Users\yasha\OneDrive\Desktop\Foundational Track\YCCECalc\obj\Debug\net8.0\YCCECalc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yasha\OneDrive\Desktop\Foundational Track\YCCECalc\obj\Debug\net8.0\YCCECalc.AssemblyInfoInputs.cache
+C:\Users\yasha\OneDrive\Desktop\Foundational Track\YCCECalc\obj\Debug\net8.0\YCCECalc.AssemblyInfo.cs
+C:\Users\yasha\OneDrive\Desktop\Foundational Track\YCCECalc\obj\Debug\net8.0\YCCECalc.csproj.CoreCompileInputs.cache
+C:\Users\yasha\OneDrive\Desktop\Foundational Track\YCCECalc\obj\Debug\net8.0\YCCECalc.dll
+C:\Users\yasha\OneDrive\Desktop\Foundational Track\YCCECalc\obj\Debug\net8.0\refint\YCCECalc.dll
+C:\Users\yasha\OneDrive\Desktop\Foundational Track\YCCECalc\obj\Debug\net8.0\YCCECalc.pdb
+C:\Users\yasha\OneDrive\Desktop\Foundational Track\YCCECalc\obj\Debug\net8.0\ref\YCCECalc.dll
